@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arsoftwareconsulting.nom.pe/sitemap.xml
